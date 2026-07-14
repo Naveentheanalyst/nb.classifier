@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Spam Message Classifier — Minimal</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+    <script type="module" src="./app.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section id="minimal" class="section minimal-section" aria-label="Spam classifier">
+        <div class="minimal-card" role="region">
+          <label class="visually-hidden" for="messageInput">Message input</label>
+          <textarea id="messageInput" rows="6" placeholder="Type or paste your message..."></textarea>
+          <div class="button-row">
+            <button class="button primary" id="predictBtn" type="button">Predict</button>
+            <button class="button secondary" id="clearBtn" type="button">Clear</button>
+          </div>
+          <div id="predictionResult" class="prediction-result empty-state" aria-live="polite">
+            <p class="result-title">Waiting for a prediction</p>
+            <p class="muted">Paste a message and tap Predict.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
